@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/*.md
+outputs/history.log
+outputs/telegram_cache/
+!outputs/.gitkeep
